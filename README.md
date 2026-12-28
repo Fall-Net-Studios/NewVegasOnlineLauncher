@@ -7,7 +7,7 @@ The launcher for **New Vegas Online (NV:O)**, a multiplayer mod for Fallout: New
 - sets up the game's load order and settings for online play, then starts the game,
 - lists co-op servers hosted by other players and connects you to them.
 
-Downloads are on the [Releases](https://github.com/<org>/<repo>/releases) page.
+Downloads are on the [Releases](https://github.com/Fall-Net-Studios/NewVegasOnlineLauncher/releases) page.
 
 ## Two versions
 
@@ -49,8 +49,8 @@ See [LICENSE](LICENSE).
 
 Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
 
-- Committers and reviewers: [Members team](https://github.com/orgs/<org>/people)
-- Approvers: [Owners](https://github.com/orgs/<org>/people?query=role%3Aowner)
+- Committers and reviewers: [Members team](https://github.com/orgs/Fall-Net-Studios/people)
+- Approvers: [Owners](https://github.com/orgs/Fall-Net-Studios/people?query=role%3Aowner)
 
 Only builds made by this repository's GitHub Actions workflow from its own source are signed, and every release is approved by hand before it is signed.
 
