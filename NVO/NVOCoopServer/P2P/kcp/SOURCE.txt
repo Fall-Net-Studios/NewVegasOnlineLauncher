@@ -1,0 +1,3 @@
+KCP 1.7 by Lin Wei (skywind3000): https://github.com/skywind3000/kcp, tag 1.7.
+MIT licence, in LICENSE.txt. ikcp.c and ikcp.h are as published, unchanged.
+Used by ..\P2PLink.cpp for reliable streams over the punched UDP path.
