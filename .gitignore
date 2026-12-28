@@ -1,0 +1,10 @@
+x64/
+Debug/
+Release/
+.vs/
+packages/
+*.vcxproj.user
+*.aps
+*.log
+NVOPrefs.ini
+imgui.ini
